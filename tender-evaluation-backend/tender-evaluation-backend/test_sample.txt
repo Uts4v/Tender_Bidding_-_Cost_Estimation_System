@@ -1,0 +1,9 @@
+Contractor Name: Test Construction Co.
+License Category: A
+Project Duration: 18
+Warranty Period: 36
+Client Rating: 4
+Project Success Rate: 95.5
+Rejection History: 1
+Safety Certification: Yes
+Bid Amount: $250,000 
