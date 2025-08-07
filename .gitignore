@@ -131,6 +131,11 @@ jspm_packages/
 *.key
 *.crt
 
+# Firebase credentials
+firebase/*.json
+**/firebase/*.json
+*-firebase-adminsdk-*.json
+
 # Uploaded files
 uploads/
 uploaded_files/
